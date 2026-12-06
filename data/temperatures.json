@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T18:34:23+00:00",
-  "updated_at_local": "19:34",
+  "updated_at": "2026-12-06T22:32:22+00:00",
+  "updated_at_local": "23:32",
   "city": {
     "temp": 28.0,
     "unit": "C",
@@ -15,9 +15,9 @@
     "measured_at": "So., 27.09. um 19:24"
   },
   "utoquai": {
-    "temp": 8.8,
+    "temp": 8.7,
     "unit": "C",
     "source": "OGD Stadt Zürich / Tiefenbrunnen",
-    "measured_at": "2026-12-06T17:00:00+00:00"
+    "measured_at": "2026-12-06T20:40:00+00:00"
   }
 }
