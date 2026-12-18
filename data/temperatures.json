@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T16:04:55+00:00",
-  "updated_at_local": "17:04",
+  "updated_at": "2026-12-18T20:14:33+00:00",
+  "updated_at_local": "21:14",
   "city": {
     "temp": 28.0,
     "unit": "C",
@@ -9,13 +9,15 @@
     "measured_at": null
   },
   "letzigraben": {
-    "temp": null,
-    "error": "[Errno 101] Network is unreachable"
+    "temp": 22.0,
+    "unit": "C",
+    "source": "badi-info.ch",
+    "measured_at": "So., 27.09. um 19:24"
   },
   "utoquai": {
-    "temp": 8.1,
+    "temp": 8.0,
     "unit": "C",
     "source": "OGD Stadt Zürich / Tiefenbrunnen",
-    "measured_at": "2026-12-18T15:00:00+00:00"
+    "measured_at": "2026-12-18T19:40:00+00:00"
   }
 }
